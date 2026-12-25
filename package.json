@@ -1,0 +1,40 @@
+{
+  "name": "@defences-ai/mcp-shield",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP (Model Context Protocol) security scanner, SHA-256 schema-pinning verifier, and live stdio JSON-RPC 2.0 proxy blocking tool poisoning and rug-pull mutations.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "bin": {
+    "mcp-shield": "./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-security",
+    "tool-poisoning",
+    "prompt-injection",
+    "schema-pinning",
+    "rug-pull",
+    "defences-ai"
+  ],
+  "author": "Defences.ai Engineering <info@defences.ai>",
+  "license": "Apache-2.0",
+  "homepage": "https://defences.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/defences-ai/mcp-shield.git"
+  }
+}
